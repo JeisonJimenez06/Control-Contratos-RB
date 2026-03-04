@@ -1,0 +1,17 @@
+{
+  "short_name": "ProyectoRB",
+  "name": "Sistema de Gestión Proyecto RB",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2683/2683262.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#0d6efd",
+  "display": "standalone",
+  "scope": "./",
+  "theme_color": "#0d6efd"
+}
